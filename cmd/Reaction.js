@@ -16,13 +16,13 @@ const reactions = {
         endpoint: "pat",
         caption: "tapote"
     },
-    frapper: {
+    gifler: {
         endpoint: "slap",
         caption: "gifle"
     },
-    donner_un_coup: {
+    punch: {
         endpoint: "punch",
-        caption: "donne un coup à"
+        caption: "donne un coup de poing à"
     },
     mordre: {
         endpoint: "bite",
@@ -32,19 +32,19 @@ const reactions = {
         endpoint: "kick",
         caption: "donne un coup de pied à"
     },
-    calin_oreiller: {
+    lappillow: {
         endpoint: "lappillow",
         caption: "utilise comme oreiller"
     },
-    tenir_la_main: {
+    tenir_main: {
         endpoint: "handhold",
         caption: "tient la main de"
     },
-    faire_un_bisou: {
+    bisou: {
         endpoint: "peck",
         caption: "fait un bisou à"
     },
-    faire_un_baiser: {
+    baiser: {
         endpoint: "blowkiss",
         caption: "envoie un baiser à"
     },
@@ -56,7 +56,7 @@ const reactions = {
         endpoint: "tickle",
         caption: "chatouille"
     },
-    mignon: {
+    nya: {
         endpoint: "nya",
         caption: "fait nya nya avec"
     },
@@ -76,7 +76,7 @@ const reactions = {
         endpoint: "happy",
         caption: "est heureux avec"
     },
-    triste: {
+    pleurer: {
         endpoint: "cry",
         caption: "pleure avec"
     },
@@ -86,7 +86,7 @@ const reactions = {
     },
     penser: {
         endpoint: "think",
-        caption: "réfléchit à propos de"
+        caption: "réfléchit à"
     },
     confus: {
         endpoint: "confused",
@@ -104,15 +104,15 @@ const reactions = {
         endpoint: "pout",
         caption: "boude contre"
     },
-    jaloux: {
+    facher: {
         endpoint: "angry",
         caption: "se fâche contre"
     },
-    faire_un_doigt: {
+    refuser: {
         endpoint: "nope",
         caption: "refuse catégoriquement"
     },
-    hausser_les_epaules: {
+    hausser_epaules: {
         endpoint: "shrug",
         caption: "hausse les épaules devant"
     },
@@ -124,19 +124,19 @@ const reactions = {
         endpoint: "clap",
         caption: "applaudit"
     },
-    taper_dans_la_main: {
+    highfive: {
         endpoint: "highfive",
         caption: "fait un high-five à"
     },
-    serrer_la_main: {
+    handshake: {
         endpoint: "handshake",
         caption: "serre la main de"
     },
-    saluer_militaire: {
+    salute: {
         endpoint: "salute",
         caption: "fait un salut militaire à"
     },
-    hocher_la_tete: {
+    hocher_tete: {
         endpoint: "nod",
         caption: "hoche la tête devant"
     },
@@ -156,11 +156,11 @@ const reactions = {
         endpoint: "run",
         caption: "court avec"
     },
-    agiter_la_queue: {
+    remuer_queue: {
         endpoint: "wag",
-        caption: "agite la queue devant"
+        caption: "remue la queue devant"
     },
-    faire_un_signe: {
+    clin_oeil: {
         endpoint: "wink",
         caption: "fait un clin d'œil à"
     },
@@ -172,27 +172,27 @@ const reactions = {
         endpoint: "stare",
         caption: "fixe"
     },
-    regarder_avec_mepris: {
+    smug: {
         endpoint: "smug",
         caption: "regarde avec arrogance"
     },
-    faire_facepalm: {
+    facepalm: {
         endpoint: "facepalm",
         caption: "fait un facepalm à cause de"
     },
-    faire_le_tableflip: {
+    tableflip: {
         endpoint: "tableflip",
         caption: "retourne la table à cause de"
     },
-    frapper_dans_le_vide: {
+    shoot: {
         endpoint: "shoot",
-        caption: "tire dans la direction de"
+        caption: "fait une animation de tir avec"
     },
-    lancer: {
+    yeet: {
         endpoint: "yeet",
         caption: "lance"
     },
-    jeter_un_sort: {
+    bonk: {
         endpoint: "bonk",
         caption: "donne un bonk à"
     },
@@ -204,111 +204,34 @@ const reactions = {
         endpoint: "carry",
         caption: "porte"
     },
-    poser_sur_le_mur: {
+    kabedon: {
         endpoint: "kabedon",
-        caption: "coince contre le mur"
+        caption: "fait un kabedon devant"
     },
-    tapoter_la_tete: {
+    poke: {
         endpoint: "poke",
         caption: "pique"
     },
-    donner_un_coup_de_poing: {
-        endpoint: "punch",
-        caption: "frappe"
-    },
-    faire_un_calin: {
+    calin: {
         endpoint: "hug",
         caption: "fait un gros câlin à"
     },
-    faire_un_coucou: {
+    tirer_langue: {
         endpoint: "bleh",
         caption: "tire la langue à"
     },
-    tirer_la_langue: {
-        endpoint: "bleh",
-        caption: "tire la langue à"
-    },
-    montrer_le_pouce: {
+    thumbsup: {
         endpoint: "thumbsup",
         caption: "fait un pouce levé à"
     },
-    faire_un_bisou_sur_le_front: {
-        endpoint: "peck",
-        caption: "embrasse doucement"
-    },
-    faire_un_calin_doux: {
-        endpoint: "cuddle",
-        caption: "serre tendrement dans ses bras"
-    },
-    applaudir_fort: {
-        endpoint: "clap",
-        caption: "applaudit fortement"
-    },
-    dormir_sur: {
+    lurk: {
         endpoint: "lurk",
         caption: "observe discrètement"
     },
-    faire_semblant: {
+    teehee: {
         endpoint: "teehee",
         caption: "rigole discrètement avec"
-    },
-    reflechir: {
-        endpoint: "think",
-        caption: "réfléchit avec"
-    },
-    faire_non: {
-        endpoint: "nope",
-        caption: "dit non à"
-    },
-    etre_fier: {
-        endpoint: "smug",
-        caption: "se montre fier devant"
-    },
-    etre_surpris: {
-        endpoint: "shocked",
-        caption: "est surpris par"
-    },
-    etre_fache: {
-        endpoint: "angry",
-        caption: "est énervé contre"
-    },
-    etre_triste: {
-        endpoint: "cry",
-        caption: "est triste avec"
-    },
-    etre_heureux: {
-        endpoint: "happy",
-        caption: "est heureux avec"
-    },
-    faire_un_saut: {
-        endpoint: "yeet",
-        caption: "fait un mouvement brusque vers"
-    },
-    saluer_joyeusement: {
-        endpoint: "wave",
-        caption: "salue joyeusement"
-    },
-    faire_un_calme: {
-        endpoint: "sleep",
-        caption: "se repose avec"
     }
-};
-
-const aliases = {
-    embeter: "poke",
-    pleurer: "cry",
-    clinoeil: "wink",
-    choquer: "shocked",
-    calin: "hug",
-    highfive: "highfive",
-    handshake: "handshake",
-    facepalm: "facepalm",
-    tableflip: "tableflip",
-    bonk: "bonk",
-    tirer: "shoot",
-    lancer: "yeet",
-    coup: "punch",
-    frapper_poing: "punch"
 };
 
 const headers = {
@@ -352,28 +275,29 @@ function convertGifToVideo(gifBuffer, outputPath) {
             return;
         }
 
-        const command = [
+        child_process.execFile(
             "ffmpeg",
-            "-y",
-            "-i", `"${inputPath}"`,
-            "-vf", `"scale=trunc(iw/2)*2:trunc(ih/2)*2"`,
-            "-c:v", "libx264",
-            "-preset", "veryfast",
-            "-pix_fmt", "yuv420p",
-            "-movflags", "+faststart",
-            `"${outputPath}"`
-        ].join(" ");
+            [
+                "-y",
+                "-i", inputPath,
+                "-vf", "scale=trunc(iw/2)*2:trunc(ih/2)*2",
+                "-c:v", "libx264",
+                "-preset", "veryfast",
+                "-pix_fmt", "yuv420p",
+                "-movflags", "+faststart",
+                outputPath
+            ],
+            (error) => {
+                fs.unlink(inputPath, () => {});
 
-        child_process.exec(command, (error) => {
-            fs.unlink(inputPath, () => {});
+                if (error) {
+                    reject(error);
+                    return;
+                }
 
-            if (error) {
-                reject(error);
-                return;
+                resolve(outputPath);
             }
-
-            resolve(outputPath);
-        });
+        );
     });
 }
 
@@ -404,8 +328,8 @@ async function addReactionCommand(commandName, endpoint, captionText) {
     ovlcmd(
         {
             nom_cmd: commandName,
-            categorie: "reactions",
-            reaction: "🎭"
+            class: "reactions",
+            react: "🎭"
         },
         async (
             ms_org,
@@ -515,41 +439,11 @@ async function addReactionCommand(commandName, endpoint, captionText) {
     );
 }
 
-const registeredCommands = new Set();
-
 (async () => {
     for (const [commandName, reaction] of Object.entries(reactions)) {
-        if (registeredCommands.has(commandName)) {
-            continue;
-        }
-
-        registeredCommands.add(commandName);
-
         await addReactionCommand(
             commandName,
             reaction.endpoint,
-            reaction.caption
-        );
-    }
-
-    for (const [commandName, endpoint] of Object.entries(aliases)) {
-        if (registeredCommands.has(commandName)) {
-            continue;
-        }
-
-        const reaction = Object.values(reactions).find(
-            item => item.endpoint === endpoint
-        );
-
-        if (!reaction) {
-            continue;
-        }
-
-        registeredCommands.add(commandName);
-
-        await addReactionCommand(
-            commandName,
-            endpoint,
             reaction.caption
         );
     }
