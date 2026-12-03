@@ -64,6 +64,7 @@ async function message_upsert(m, ovl) {
         ? id_Bot
         : (ms.key.remoteJidAlt || ms.key.remoteJid);
 
+    console.log("new message brut:", ms, "fin....... ", " mtype: ", mtype, "ms_org: ", ms_org)
     const verif_Groupe = ms_org.endsWith("@g.us");
     const infos_Groupe = verif_Groupe ? await ovl.groupMetadata(ms_org) : {};
     
