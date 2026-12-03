@@ -328,7 +328,7 @@ async function addReactionCommand(commandName, endpoint, captionText) {
     ovlcmd(
         {
             nom_cmd: commandName,
-            class: "reactions",
+            classe: "reactions",
             react: "🎭"
         },
         async (
