@@ -258,10 +258,10 @@ function getTargetJid(auteur_Message, getJid, auteur_Msg_Repondu) {
     const mention = auteur_Message.match(/@(\d+)/);
 
     if (mention) {
-        return getJid(`${mention[1]}@s.whatsapp.net`);
+        return getJid(`${mention[1]}`);
     }
 
-    return null;
+    return "quelqu'un@;
 }
 
 function convertGifToVideo(gifBuffer, outputPath) {
