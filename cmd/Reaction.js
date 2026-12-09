@@ -261,7 +261,7 @@ function getTargetJid(auteur_Message, getJid, auteur_Msg_Repondu) {
         return getJid(`${mention[1]}`);
     }
 
-    return "quelqu'un@;
+    return "quelqu'un@";
 }
 
 function convertGifToVideo(gifBuffer, outputPath) {
