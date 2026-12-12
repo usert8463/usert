@@ -1,6 +1,6 @@
 {
   "name": "OVL-MD-V2",
-  "version": "2.1.6",
+  "version": "2.1.7",
   "description": "Bot Whatsapp multi-appareil developpé par Ainz",
   "main": "Ovl.js",
   "type": "commonjs",
